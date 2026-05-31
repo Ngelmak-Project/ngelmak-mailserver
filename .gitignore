@@ -1,0 +1,5 @@
+# Mailserver configuration (contains sensitive data)
+data/
+
+# IDE settings
+.vscode/
