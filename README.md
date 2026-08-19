@@ -158,12 +158,14 @@ Create email accounts and aliases
 docker‑mailserver uses the `setup` utility.
 
 ```bash
-setup email add info@<domain> <password>
+setup email add info@<domain> '<password>'
 setup alias add admin@<domain> external-account@gmail.com
 setup alias add info@<domain> external-account@gmail.com
 setup email list
 setup alias list
 ```
+
+Aliases make sure that any email that comes to these accounts is forwarded to a third-party email address (external-account@gmail.com), where they are retrieved (eg: via third-party web or mobile app), instead of connecting directly to docker-mailserer with POP3 / IMAP.
 
 ---
 
